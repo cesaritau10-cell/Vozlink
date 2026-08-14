@@ -1,0 +1,6 @@
+{
+  "name": "VozLink",
+  "description": "Autonomous neural translation hub with real-time translation, dual-mic continuous conversation, batch document and subtitle translation, text-to-speech, audio processing, and customizable technical glossaries powered by Gemini 3.7 Flash.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
